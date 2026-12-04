@@ -1,0 +1,51 @@
+/* TrueTracked settings page. Uses WordPress admin colors only. */
+.truetracked-admin .truetracked-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	max-width: 760px;
+	margin: 16px 0;
+	padding: 4px 20px 16px;
+}
+
+.truetracked-admin .truetracked-card h2 {
+	margin-top: 16px;
+}
+
+.truetracked-admin .truetracked-facts th {
+	text-align: left;
+	padding: 4px 24px 4px 0;
+	font-weight: 600;
+	vertical-align: top;
+}
+
+.truetracked-admin .truetracked-facts td {
+	padding: 4px 0;
+}
+
+.truetracked-admin .truetracked-error {
+	color: #b32d2e;
+}
+
+.truetracked-admin .truetracked-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+	margin: 1em 0;
+}
+
+.truetracked-admin .truetracked-inline-form {
+	display: inline-block;
+	margin: 0;
+}
+
+.truetracked-admin .truetracked-list {
+	list-style: disc;
+	padding-left: 20px;
+}
+
+.truetracked-admin .truetracked-role {
+	display: inline-block;
+	margin: 0 16px 8px 0;
+}
